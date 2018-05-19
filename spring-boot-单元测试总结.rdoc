@@ -48,9 +48,7 @@ Ctrl+Shift +T
 由于一个项目中我们会写很多很多测试类，而测试类上面是需要以下几个注解的，每建一个类都去补注解，太麻烦，我们就在这个类中加上注解，其他测试类直接继承这个类就好了。
 如：
 
-/**
- * Created by jihaifeng on 2018/5/17.
- */
+
 @RunWith(SpringJUnit4ClassRunner.class)
 @SpringBootTest(classes = WebApplication.class)
 public class BaseTest {
@@ -58,9 +56,6 @@ public class BaseTest {
 }
 
 例子：
-/**
- * Created by jihaifeng on 2018/5/14.
- */
 
 public class JobApiTest extends BaseTest {
     @Autowired
