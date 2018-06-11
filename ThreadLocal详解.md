@@ -1,0 +1,1 @@
+ThreadLocal： 线程局部变量。
